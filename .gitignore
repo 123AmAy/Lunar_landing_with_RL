@@ -1,0 +1,8 @@
+first_rl/
+__pycache__/
+.ipynb_checkpoints/
+**/__pycache__/
+**/.ipynb_checkpoints/
+**/results/
+*.mp4
+*.zip
